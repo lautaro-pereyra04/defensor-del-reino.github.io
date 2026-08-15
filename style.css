@@ -1,0 +1,112 @@
+body {
+
+ margin: 0;
+
+}
+
+
+h1 {
+
+ position: absolute;
+
+ top: 50px;
+
+ left: 80px;
+
+
+}
+
+.slide {
+
+ position: relative;
+
+}
+
+
+.slide img {
+
+ display: block;
+
+ width: 80%;
+
+}
+
+
+#jugar {
+
+ position: absolute;
+
+ top: 43%;
+
+ left: 27%;
+
+ width: 27%;
+
+ height: 15%;
+
+ background: transparent;
+
+ border: none;
+
+ cursor: pointer;
+
+}
+
+/* Botón "Siguiente" y volver a jugar */
+.stylized-btn {
+  position: absolute;
+  bottom: 8%;
+  right: 22%;
+  padding: 12px 32px;
+  background: rgba(0, 0, 0, 0.6);
+  color: #fff;
+  border: 2px solid #fff;
+  border-radius: 6px;
+  font-family: "Century", serif;
+  font-size: 1.3rem;
+  letter-spacing: 1px;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+ 
+.stylized-btn:hover {
+  background: rgba(0, 0, 0, 0.85);
+  transform: scale(1.05);
+}
+
+.dir-btn {
+  position: absolute;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+}
+ 
+.dir-arriba {
+  top: 3%;
+  left: 25%;
+  width: 3.5%;
+  height: 19%;
+}
+ 
+.dir-abajo {
+  top: 38.7%;
+  left: 25%;
+  width: 3.5%;
+  height: 19%;
+}
+ 
+.dir-izquierda {
+  top: 27.5%;
+  left: 13%;
+  width: 11%;
+  height: 5%;
+}
+ 
+.dir-derecha {
+  top: 27.5%;
+  left: 29.5%;
+  width: 11%;
+  height: 5%;
+}
